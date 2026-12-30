@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dhejasri K | Python Developer and AI Engineer</title>
+<meta name="claude:search" content="Personal portfolio of Dhejasri K, a Python developer and AI engineer in Chennai. It features an Outlook-integrated AI Mail Agent case study, RAG chatbot, logistics API and EDI automation, and OCR document extraction. Looks like a clean developer portfolio with light and dark themes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -87,11 +88,23 @@ section{padding:64px 0}
 .contact p{max-width:34rem;color:var(--muted);font-size:1.1rem;margin:0 0 24px}
 .contact .big{display:inline-block;font:700 clamp(1.3rem,4vw,2.2rem) "Bricolage Grotesque",sans-serif;text-decoration:none;border-bottom:3px solid var(--mark);color:var(--ink);word-break:break-all}
 .links2{margin-top:26px;display:flex;gap:22px;flex-wrap:wrap}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin:0 0 30px;counter-reset:s}
+.flow div{position:relative;background:var(--surface);border:1px solid var(--line);padding:18px 16px 16px;counter-increment:s}
+.flow div+div{border-left:0}
+.flow div::before{content:counter(s);display:block;font:800 1.4rem "Bricolage Grotesque",sans-serif;color:var(--accent);margin-bottom:6px}
+.flow b{display:block;font-family:"Bricolage Grotesque",sans-serif;margin-bottom:4px}
+.flow span{font-size:.88rem;color:var(--muted);line-height:1.45;display:block}
+.feat{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 40px;margin-bottom:26px}
+.feat h3{font-size:1.1rem;margin-bottom:6px}
+.feat p{margin:0;color:var(--muted)}
+.note{border-left:4px solid var(--mark);padding:4px 0 4px 16px;max-width:46rem;color:var(--muted)}
 footer{padding:26px 0 44px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
 @media (max-width:780px){
   .hero{padding-top:40px}
   .hero .wrap,.grid,.sk{grid-template-columns:1fr}
   .stats .wrap{grid-template-columns:repeat(2,1fr)}
+  .flow,.feat{grid-template-columns:1fr}
+  .flow div+div{border-left:1px solid var(--line);border-top:0}
   .stats div:nth-child(3){border-left:0;padding-left:0}
   nav .links a{display:none}
 }
@@ -100,31 +113,31 @@ footer{padding:26px 0 44px;border-top:1px solid var(--line);color:var(--muted);f
 </head>
 <body>
 <nav><div class="wrap"><b>Dhejasri K</b>
-<div class="links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+<div class="links"><a href="#about">About</a><a href="#mail-agent">Mail Agent</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
 <button id="theme" type="button" aria-label="Switch between light and dark theme">Theme</button></div></div></nav>
 
 <header class="hero"><div class="wrap">
   <div>
     <div class="pill"><i></i>Open to AI Engineer roles</div>
     <h1>Dhejasri K<span>Python developer and AI engineer</span></h1>
-    <p class="lead">I build backend services and AI automation that turn logistics documents and emails into structured data, from OCR pipelines to RAG chatbots and multi-agent workflows.</p>
-    <div class="btns"><a class="p" href="#projects">See my projects</a><a class="s" href="mailto:dhejasrik@gmail.com">Email me</a></div>
+    <p class="lead">I build backend services and AI automation for logistics, from an Outlook-integrated Mail Agent and RAG chatbots to EDI and API integrations.</p>
+    <div class="btns"><a class="p" href="#mail-agent">See the Mail Agent</a><a class="s" href="mailto:dhejasrik@gmail.com">Email me</a></div>
   </div>
-  <div class="doc" role="img" aria-label="House Bill of Lading fields extracted into JSON">
-    <h3>House Bill of Lading → JSON</h3>
-    <div class="row"><span>BL number</span><mark>extracted</mark></div>
-    <div class="row"><span>Container number</span><mark>extracted</mark></div>
-    <div class="row"><span>Ports</span><mark>extracted</mark></div>
-    <div class="row"><span>Parties</span><mark>extracted</mark></div>
-    <div class="row"><span>HS code</span><mark>extracted</mark></div>
-    <div class="row"><span>Goods description</span><mark>extracted</mark></div>
+  <div class="doc" role="img" aria-label="Example of an inbox sorted by the Mail Agent">
+    <h3>Mail Agent: unread inbox → sorted</h3>
+    <div class="row"><span>Login verification code</span><mark>OTP · extracted</mark></div>
+    <div class="row"><span>Employee detail request</span><mark>Auto-reply sent</mark></div>
+    <div class="row"><span>Shipment hold, urgent</span><mark>Flagged · manual review</mark></div>
+    <div class="row"><span>General update</span><mark>Non-OTP · filed</mark></div>
+    <div class="row"><span>Corrupted attachment</span><mark>Processing failed</mark></div>
+    <div class="row"><span>Follow-up: “her date of birth”</span><mark>Resolved from thread</mark></div>
   </div>
 </div></header>
 
 <div class="stats"><div class="wrap">
+  <div><b>Outlook</b><small>integrated AI Mail Agent</small></div>
+  <div><b>4</b><small>inbox outcomes: OTP, non-OTP, review, failed</small></div>
   <div><b>50% → 90%</b><small>HBL field-level accuracy</small></div>
-  <div><b>137</b><small>HBL PDFs tested</small></div>
-  <div><b>87%</b><small>violence detection accuracy</small></div>
   <div><b>1 year</b><small>professional experience</small></div>
 </div></div>
 
@@ -133,17 +146,39 @@ footer{padding:26px 0 44px;border-top:1px solid var(--line);color:var(--muted);f
   <p class="about">I’m a software engineer with one year of experience in Python backend development, REST API integration, and document and email automation. I work with OCR, LLMs, RAG, LangChain, and prompt engineering, and I build chatbots and design AI agents that handle logistics workflows. I hold a B.Tech in Information Technology (Jeppiaar Engineering College, 2024, CGPA 8.52/10).</p>
 </div></section>
 
+<section id="mail-agent" style="padding-top:0"><div class="wrap">
+  <h2 class="h">Featured project: AI Mail Agent</h2>
+  <p class="about" style="margin-bottom:26px">An agent integrated with Outlook that reads unread mail in batches, decides what each message is, and acts on it, so people spend less time sorting and answering routine emails.</p>
+  <div class="flow">
+    <div><b>Fetch</b><span>Pulls unread Outlook emails in batches.</span></div>
+    <div><b>Classify</b><span>An LLM sorts each mail: OTP, non-OTP, manual review, or failed.</span></div>
+    <div><b>Act</b><span>Applies Outlook categories and folders and extracts OTPs.</span></div>
+    <div><b>Reply</b><span>Finds the employee and requested field, looks it up in Excel, and writes the answer.</span></div>
+    <div><b>Escalate</b><span>Flags high-priority mail for a person to review.</span></div>
+  </div>
+  <div class="feat">
+    <div><h3>Thread awareness</h3><p>Follow-up questions such as “her date of birth” are resolved from earlier messages, so the agent doesn’t ask again or repeat answered information.</p></div>
+    <div><h3>Safe by design</h3><p>Anything the model can’t handle goes to Manual Review or Processing Failed instead of being guessed, so a person always sees the hard cases.</p></div>
+    <div><h3>Runs in the background</h3><p>A background worker processes mail on a schedule, tested with Windows Task Scheduler.</p></div>
+    <div><h3>Part of a bigger design</h3><p>Planned as the Mail Agent in a Master Agent setup with a Document Agent, which handles logistics documents such as HBL and MBL.</p></div>
+  </div>
+  <div class="chips" style="margin-bottom:22px"><span>Python</span><span>LLM</span><span>Prompt engineering</span><span>Microsoft Outlook</span><span>Excel</span><span>Windows Task Scheduler</span></div>
+  <p class="note">This is a proof of concept built at work, so the code is private. I’m happy to walk through the design and how I tested it in an interview.</p>
+</div></section>
+
 <section id="experience" style="padding-top:0"><div class="wrap">
   <h2 class="h">Experience</h2>
   <div class="tl">
-    <h3>Software Engineer, NewAge Software &amp; Solutions</h3>
+    <h3>Python Developer, NewAge Software &amp; Solutions</h3>
     <p class="meta">Chennai | December 2025 to present</p>
     <ul>
-      <li>Automated logistics pre-alert processing by extracting data from HBL, MBL, manifest, and debit note documents into structured JSON.</li>
-      <li>Built an HBL extraction pipeline with PyMuPDF and RapidOCR for digital and scanned PDFs, raising field-level accuracy from 50% to 90% with template and rule-based fixes.</li>
-      <li>Tested Gemini and other LLM/VLM models for document extraction, with prompt engineering and validation checks.</li>
-      <li>Designed a multi-agent architecture (Master Agent with Mail and Document Agents) and built a Mail Agent proof of concept.</li>
-      <li>Integrated UPS and Fluent Cargo APIs into backend workflows.</li>
+      <li>Integrated the Fluent Cargo third-party API to ingest logistics data into backend workflows.</li>
+      <li>Built UPS air waybill creation for the WMS using the UPS API.</li>
+      <li>Developed email automation backed by an Oracle database, scheduled with cron jobs.</li>
+      <li>Built an FTP extraction workflow to pull documents from FTP servers for processing.</li>
+      <li>Automated pre-alert EDI processing by extracting data from HBL, MBL, debit note, and manifest documents, raising HBL field-level accuracy from 50% to 90% across 137 PDFs.</li>
+      <li>Built an AI Email Agent integrated with Outlook, and a chatbot using an LLM and RAG with LangChain.</li>
+      <li>Automated Grok bot testing using prompt engineering and Playwright scripts.</li>
     </ul>
   </div>
 </div></section>
@@ -154,9 +189,6 @@ footer{padding:26px 0 44px;border-top:1px solid var(--line);color:var(--muted);f
     <article class="card"><h3>HBL Document Extraction</h3>
       <p>A hybrid text and OCR pipeline that reads House Bill of Lading PDFs, validates each field against ground-truth data, and lifted field-level accuracy from 50% to 90% across 137 documents.</p>
       <div class="chips"><span>Python</span><span>PyMuPDF</span><span>RapidOCR</span><span>JSON</span></div></article>
-    <article class="card"><h3>AI Email Agent</h3>
-      <p>Reads unread Outlook emails in batches, classifies them, extracts OTPs, files them into categories and folders, and flags urgent ones. It writes replies from an Excel data source and uses earlier messages to answer follow-ups.</p>
-      <div class="chips"><span>Python</span><span>LLM</span><span>Outlook</span><span>Excel</span></div></article>
     <article class="card"><h3>LLM Chatbot with RAG</h3>
       <p>A chatbot built with an LLM, retrieval-augmented generation (RAG), and LangChain. It retrieves relevant context before answering, so responses are grounded in that context.</p>
       <div class="chips"><span>Python</span><span>LLM</span><span>RAG</span><span>LangChain</span></div></article>
